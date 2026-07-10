@@ -95,3 +95,7 @@ MIT
 Built by [PulseAgent](https://pulseagent.io) — AI-powered B2B sales automation.
 
 If you find this useful, check out our [B2B SDR Agent template](https://github.com/iPythoning/b2b-sdr-agent-template) (open source, one-liner deploy).
+
+## Support
+
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=dayongfan&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/dayongfan)
