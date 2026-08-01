@@ -27,6 +27,26 @@
 
 - ⚠️ **本仓库尚无自动化验证命令。** 首个接手的 agent 必须补上，或在此显式写明手工冒烟步骤 —— 不要留占位符。
 
+## 仓库速览（自动提取，供冷启动）
+
+
+
+
+
+
+> 以下内容由 `agents-enrich-handoff.py` 从**本仓库文件**自动提取，只含事实，不含推测。
+> 「当前目标 / 下一步」仍需人工填写——脚本无法知道你这轮要做什么。
+
+### 这是什么
+
+One Markdown file → publish to your blog + generate platform-ready content for WeChat, Zhihu, Xiaohongshu, and more. A [Claude Code](https://claude.ai/code) skill for content distribution across Chinese social media platforms. You write a blog post in Markdown. Now you need it on WeChat, Zhihu, Xiaohongshu, and your blog. Each platform wants a different format. You spend 30 minutes reformatting.
+
+### 目录与文件构成
+
+顶层：`AGENTS.md`、`CHANGELOG.md`、`CLAUDE.md`、`GEMINI.md`、`LICENSE`、`README.md`、`SKILL.md`、`docs/`、`examples/`、`scripts/`
+
+主要文件类型：`.md` × 11、`.sh` × 1、`.py` × 1
+
 ## 最近交接记录
 
 | 日期 | 操作者 | 摘要 |
